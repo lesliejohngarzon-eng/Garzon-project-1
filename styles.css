@@ -262,10 +262,32 @@ h1, h2, h3, p { margin-top: 0; }
 .about-note { align-self: center; padding: 20px 0 20px 20px; border-left: 1px solid #afb49f; color: #69755b; }
 .profile-detail + .profile-detail { margin-top: 24px; }
 .profile-detail h3 { margin: 0 0 10px; color: #898d83; font: 8px var(--mono); letter-spacing: .08em; }
-.skill-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
-.skill-list li { padding: 6px 8px; border: 1px solid #c5cabb; color: #596255; font: 10px var(--mono); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
-.skill-list li:hover { transform: translateY(-2px); border-color: #9bae70; background: #f5f3ed; }
 .hobby-list { margin: 0; color: #69755b; font-size: 12px; line-height: 1.6; }
+
+/* Skills */
+.skills-section { padding-top: 112px; padding-bottom: 120px; }
+.skills-section .section-heading { margin-bottom: 38px; }
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.skill-card {
+  min-height: 205px;
+  padding: 23px;
+  border: 1px solid var(--line);
+  background: #eeece4;
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+.skill-card:hover { transform: translateY(-4px); border-color: #b7c29c; background: #f9f8f3; }
+.skill-symbol {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 30px;
+  place-items: center;
+  background: #dfe7d2;
+  color: #60734f;
+  font: 13px var(--mono);
+}
+.skill-card h3 { margin: 0 0 7px; font: 600 18px var(--display); letter-spacing: -.03em; }
+.skill-card p { margin: 0; color: var(--muted); font-size: 11px; }
 
 /* Contact and footer */
 .contact-section {
@@ -306,13 +328,15 @@ h1, h2, h3, p { margin-top: 0; }
   .about-inner { grid-template-columns: .7fr 1.3fr; gap: 32px; }
   .about-photo { width: min(100%, 190px); }
   .about-note { grid-column: 2; }
+  .skills-grid { gap: 12px; }
+  .skill-card { min-height: 185px; padding: 18px; }
 }
 
 @media (max-width: 560px) {
   .page-width, .site-header { width: calc(100% - 40px); }
   .site-header { min-height: 72px; }
-  .main-nav { gap: 17px; }
-  .main-nav a { font-size: 11px; }
+  .main-nav { gap: 12px; }
+  .main-nav a { font-size: 10px; }
   .availability { font-size: 0; gap: 0; }
   .availability-dot { width: 8px; height: 8px; }
   .hero { padding-top: 63px; }
@@ -338,6 +362,11 @@ h1, h2, h3, p { margin-top: 0; }
   .about-photo { width: 165px; }
   .about-copy h2 { font-size: 39px; }
   .about-note { grid-column: auto; padding: 20px 0 0; border-top: 1px solid #afb49f; border-left: 0; }
+  .skills-section { padding-top: 76px; padding-bottom: 82px; }
+  .skills-grid { grid-template-columns: 1fr; gap: 12px; }
+  .skill-card { min-height: 0; display: grid; grid-template-columns: 38px 1fr; align-items: center; column-gap: 14px; padding: 16px; }
+  .skill-symbol { grid-row: span 2; margin: 0; }
+  .skill-card h3 { margin-bottom: 4px; }
   .contact-section { padding-top: 83px; padding-bottom: 85px; }
   .contact-section h2 { font-size: 68px; }
   .contact-decoration { top: 65px; right: -25%; font-size: 200px; }
