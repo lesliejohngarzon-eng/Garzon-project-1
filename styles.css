@@ -214,6 +214,7 @@ h1, h2, h3, p { margin-top: 0; }
 .about-copy h2 { margin: 20px 0 19px; font-size: clamp(35px, 3.8vw, 47px); }
 .about-copy h2 span { color: #779a42; font-family: Georgia, serif; font-weight: 400; font-style: italic; }
 .about-copy > p:not(.eyebrow) { max-width: 440px; margin-bottom: 23px; color: #70766c; font-size: 12px; line-height: 1.9; }
+.about-copy .about-status { margin-bottom: 12px; color: #779a42; font: 10px var(--mono); letter-spacing: .06em; }
 .about-note { align-self: center; padding: 20px 0 20px 20px; border-left: 1px solid #afb49f; color: #69755b; }
 .profile-detail + .profile-detail { margin-top: 24px; }
 .profile-detail h3 { margin: 0 0 10px; color: #898d83; font: 8px var(--mono); letter-spacing: .08em; }
