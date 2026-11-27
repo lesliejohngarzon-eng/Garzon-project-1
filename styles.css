@@ -143,7 +143,7 @@ h1, h2, h3, p { margin-top: 0; }
   width: 45%;
   height: 430px;
   overflow: hidden;
-  background: #dce5d2;
+  background: linear-gradient(145deg, #e1e9d8, #cbd9c1);
 }
 
 .hero-art .sun { transition: transform .5s ease; }
@@ -285,7 +285,9 @@ h1, h2, h3, p { margin-top: 0; }
   background: #dfe7d2;
   color: #60734f;
   font: 13px var(--mono);
+  transition: transform .3s ease, background .3s ease;
 }
+.skill-card:hover .skill-symbol { transform: rotate(-8deg) scale(1.06); background: var(--green); }
 .skill-card h3 { margin: 0 0 7px; font: 600 18px var(--display); letter-spacing: -.03em; }
 .skill-card p { margin: 0; color: var(--muted); font-size: 11px; }
 
@@ -312,6 +314,18 @@ h1, h2, h3, p { margin-top: 0; }
 .social-links { gap: 20px; }
 .social-links a { display: inline-block; color: #62685f; font: 8px var(--mono); transition: color .2s ease, transform .2s ease; }
 .social-links a:hover { color: #769b38; transform: translateY(-2px); }
+
+/* Scroll reveal */
+.has-scroll-reveal [data-reveal] {
+  opacity: 0;
+  filter: blur(5px);
+  transition: opacity .7s ease, filter .7s ease;
+}
+.has-scroll-reveal [data-reveal].is-visible { opacity: 1; filter: blur(0); }
+.has-scroll-reveal .project-card:nth-child(2),
+.has-scroll-reveal .skill-card:nth-child(2) { transition-delay: .12s; }
+.has-scroll-reveal .project-card:nth-child(3),
+.has-scroll-reveal .skill-card:nth-child(3) { transition-delay: .24s; }
 
 /* Responsive layouts */
 @media (max-width: 800px) {

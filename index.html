@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -27,7 +28,7 @@
 
   <main>
     <section class="hero page-width" id="home">
-      <div class="hero-copy">
+      <div class="hero-copy" data-reveal>
         <p class="eyebrow"><span class="eyebrow-line"></span> SECOND-YEAR BSIT STUDENT</p>
         <h1>Building my future<br>on the <span>web.</span></h1>
         <p class="hero-description">I’m John Leslie Garzon, an IT student learning to create useful web experiences with HTML, CSS, and PHP.</p>
@@ -36,7 +37,7 @@
           <a class="text-link" href="#about">A bit about me <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-label="Abstract illustration of a sun setting over a layered landscape" role="img">
+      <div class="hero-art" data-reveal aria-label="Abstract illustration of a sun setting over a layered landscape" role="img">
         <div class="art-label">A LITTLE LESS NOISE<br>A LITTLE MORE MEANING</div>
         <div class="sun"></div>
         <div class="orbit orbit-one"></div>
@@ -46,7 +47,7 @@
         <span class="art-coordinate">37° 46' 49.5" N&nbsp; 122° 25' 09.5" W</span>
         <span class="art-index">FIG. 01 — GOOD THINGS TAKE SHAPE</span>
       </div>
-      <div class="hero-bottom">
+      <div class="hero-bottom" data-reveal>
         <span>INFORMATION TECHNOLOGY</span>
         <a href="#work">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
         <span>HTML · CSS · PHP</span>
@@ -54,7 +55,7 @@
     </section>
 
     <section class="work-section page-width" id="work">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal>
         <div>
           <p class="eyebrow"><span class="eyebrow-line"></span> SELECTED WORK · 2022—25</p>
           <h2>A few things<br>I've put into the world.</h2>
@@ -63,7 +64,7 @@
       </div>
 
       <div class="project-grid">
-        <article class="project-card project-featured">
+        <article class="project-card project-featured" data-reveal>
           <a class="project-image image-grove" href="#contact" aria-label="Ask about the Grove project">
             <div class="grove-window">
               <div class="grove-topbar"><span>grove</span><span>THE EVERYDAY, GROWN BETTER</span><span>☰</span></div>
@@ -84,7 +85,7 @@
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card" data-reveal>
           <a class="project-image image-tidal" href="#contact" aria-label="Ask about the Tidal project">
             <div class="tidal-mark">tidal<span>®</span></div>
             <div class="tidal-copy">Your money.<br><i>In motion.</i></div>
@@ -99,7 +100,7 @@
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card" data-reveal>
           <a class="project-image image-fieldnotes" href="#contact" aria-label="Ask about the Fieldnotes project">
             <div class="fieldnotes-stamp">FIELD<br>NOTES<br><span>№ 04 — OUTSIDE</span></div>
             <div class="fieldnotes-sun"></div>
@@ -117,17 +118,17 @@
 
     <section class="about-section" id="about">
       <div class="about-inner page-width">
-        <div class="about-photo">
+        <div class="about-photo" data-reveal>
           <img src="assets/john-leslie-garzon.png" alt="Portrait of John Leslie Garzon">
         </div>
-        <div class="about-copy">
+        <div class="about-copy" data-reveal>
           <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE ABOUT ME</p>
           <h2>A student<br>learning by <span>building.</span></h2>
           <p class="about-status">Second-year BSIT student</p>
           <p>I’m John Leslie Garzon, a second-year BSIT student learning web development with HTML, CSS, and PHP. I enjoy turning new ideas into projects and improving one step at a time.</p>
           <a class="text-link" href="mailto:hello@johnlesliegarzon.com">More about how I work <span aria-hidden="true">↗</span></a>
         </div>
-        <aside class="about-note" aria-label="Hobbies">
+        <aside class="about-note" data-reveal aria-label="Hobbies">
           <div class="profile-detail">
             <h3>HOBBIES</h3>
             <p class="hobby-list">Basketball · Coding</p>
@@ -137,7 +138,7 @@
     </section>
 
     <section class="skills-section page-width" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal>
         <div>
           <p class="eyebrow"><span class="eyebrow-line"></span> SKILLS · CURRENT TOOLKIT</p>
           <h2 id="skills-title">Tools I use<br>to build for the web.</h2>
@@ -145,17 +146,17 @@
         <p class="section-aside">The technologies I’m learning and using in my projects.</p>
       </div>
       <div class="skills-grid">
-        <article class="skill-card">
+        <article class="skill-card" data-reveal>
           <span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>
           <h3>HTML</h3>
           <p>Markup and page structure</p>
         </article>
-        <article class="skill-card">
+        <article class="skill-card" data-reveal>
           <span class="skill-symbol" aria-hidden="true">#</span>
           <h3>CSS</h3>
           <p>Styling and layout</p>
         </article>
-        <article class="skill-card">
+        <article class="skill-card" data-reveal>
           <span class="skill-symbol" aria-hidden="true">$</span>
           <h3>PHP</h3>
           <p>Server-side scripting</p>
@@ -163,7 +164,7 @@
       </div>
     </section>
 
-    <section class="contact-section page-width" id="contact">
+    <section class="contact-section page-width" id="contact" data-reveal>
       <p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD ONE IN MIND?</p>
       <h2>Let's make<br><span>it matter.</span></h2>
       <a class="contact-link" href="mailto:hello@johnlesliegarzon.com">hello@johnlesliegarzon.com <span aria-hidden="true">↗</span></a>
