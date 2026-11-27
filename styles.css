@@ -180,8 +180,7 @@ h1, h2, h3, p { margin-top: 0; }
   letter-spacing: -.06em;
 }
 .section-aside { max-width: 210px; margin: 0 0 7px; color: var(--muted); font-size: 12px; line-height: 1.7; }
-.project-grid { display: grid; grid-template-columns: 1.25fr 1fr; column-gap: 24px; row-gap: 54px; }
-.project-large { grid-row: span 2; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 24px; align-items: start; }
 
 .project-card { transition: transform .3s ease; }
 .project-card:hover, .project-card:focus-within { transform: translateY(-4px); }
@@ -195,7 +194,6 @@ h1, h2, h3, p { margin-top: 0; }
   transition: filter .3s ease, box-shadow .3s ease;
 }
 .project-image:hover, .project-image:focus-visible { filter: saturate(1.12); box-shadow: 0 14px 28px rgb(29 39 34 / 12%); }
-.project-large .project-image { height: 460px; }
 .project-open {
   position: absolute;
   z-index: 3;
@@ -218,13 +216,13 @@ h1, h2, h3, p { margin-top: 0; }
 .project-type { padding-top: 4px; white-space: nowrap; color: #888d83; font: 8px var(--mono); letter-spacing: .04em; }
 
 .image-grove { display: grid; place-items: center; background: #d3ddc1; }
-.grove-window { position: relative; width: 78%; height: 78%; overflow: hidden; background: #f2eddf; box-shadow: 0 17px 35px #4c59401c; }
-.grove-topbar { position: relative; z-index: 1; display: flex; justify-content: space-between; padding: 13px 15px; border-bottom: 1px solid #dcd9ce; color: #5e6f4f; font: 7px var(--mono); letter-spacing: .05em; }
+.grove-window { position: relative; width: 78%; height: 88%; overflow: hidden; background: #f2eddf; box-shadow: 0 17px 35px #4c59401c; }
+.grove-topbar { position: relative; z-index: 1; display: flex; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid #dcd9ce; color: #5e6f4f; font: 7px var(--mono); letter-spacing: .05em; }
 .grove-topbar span:first-child { font: 700 15px var(--display); letter-spacing: -.08em; }
-.grove-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; padding: 37px 0 0 23px; color: #58664a; }
+.grove-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; padding: 22px 0 0 16px; color: #58664a; }
 .grove-content > span:first-child { font: 7px var(--mono); letter-spacing: .1em; }
-.grove-content strong { margin-top: 13px; font: 500 clamp(31px, 4vw, 48px)/.95 var(--display); letter-spacing: -.08em; }
-.grove-content .grove-cta { margin-top: 20px; padding: 9px 10px; background: #72855c; color: #fff; font: 7px var(--mono); }
+.grove-content strong { margin-top: 11px; font: 500 clamp(28px, 3vw, 40px)/.95 var(--display); letter-spacing: -.08em; }
+.grove-content .grove-cta { margin-top: 12px; padding: 7px 8px; background: #72855c; color: #fff; font: 7px var(--mono); }
 .grove-produce { position: absolute; border-radius: 50%; }
 .produce-one { width: 155px; height: 155px; right: 4%; bottom: -12px; background: #d9904e; box-shadow: inset -15px -15px 0 #b87540; }
 .produce-two { width: 94px; height: 94px; right: 33%; bottom: 10px; background: #a7b87f; box-shadow: inset -12px -10px 0 #869a66; }
@@ -296,7 +294,9 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-bottom { margin-top: 45px; }
   .hero-bottom span:last-child { display: none; }
   .work-section { padding-top: 85px; padding-bottom: 90px; }
-  .project-large .project-image { height: 390px; }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-large { grid-column: 1 / -1; }
+  .project-large .project-image { height: 360px; }
   .project-image { height: 245px; }
   .about-inner { grid-template-columns: .7fr 1.3fr; gap: 32px; }
   .about-photo { width: min(100%, 190px); }
@@ -320,7 +320,7 @@ h1, h2, h3, p { margin-top: 0; }
   .section-heading h2 { font-size: 39px; }
   .section-aside { margin-top: 16px; }
   .project-grid { grid-template-columns: 1fr; row-gap: 36px; }
-  .project-large { grid-row: auto; }
+  .project-large { grid-column: auto; }
   .project-large .project-image, .project-image { height: min(83vw, 350px); }
   .grove-content { padding-top: 29px; padding-left: 16px; }
   .grove-topbar { padding: 10px; }
