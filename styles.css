@@ -214,10 +214,12 @@ h1, h2, h3, p { margin-top: 0; }
 .about-copy h2 { margin: 20px 0 19px; font-size: clamp(35px, 3.8vw, 47px); }
 .about-copy h2 span { color: #779a42; font-family: Georgia, serif; font-weight: 400; font-style: italic; }
 .about-copy > p:not(.eyebrow) { max-width: 440px; margin-bottom: 23px; color: #70766c; font-size: 12px; line-height: 1.9; }
-.about-note { align-self: end; padding-bottom: 18px; color: #69755b; }
-.note-asterisk { font-size: 24px; }
-.about-note p { margin: 10px 0 17px; font: 500 15px/1.55 var(--display); letter-spacing: -.03em; }
-.note-caption { color: #92978d; font: 7px var(--mono); letter-spacing: .05em; }
+.about-note { align-self: center; padding: 20px 0 20px 20px; border-left: 1px solid #afb49f; color: #69755b; }
+.profile-detail + .profile-detail { margin-top: 24px; }
+.profile-detail h3 { margin: 0 0 10px; color: #898d83; font: 8px var(--mono); letter-spacing: .08em; }
+.skill-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.skill-list li { padding: 6px 8px; border: 1px solid #c5cabb; color: #596255; font: 10px var(--mono); }
+.hobby-list { margin: 0; color: #69755b; font-size: 12px; line-height: 1.6; }
 
 .contact-section { position: relative; overflow: hidden; padding-top: 116px; padding-bottom: 115px; }
 .contact-section h2 { position: relative; z-index: 1; margin: 27px 0 27px; font: 600 clamp(62px, 8vw, 100px)/.94 var(--display); letter-spacing: -.08em; }
@@ -273,8 +275,7 @@ h1, h2, h3, p { margin-top: 0; }
   .about-inner { grid-template-columns: 1fr; gap: 31px; padding-top: 64px; padding-bottom: 65px; }
   .about-photo { width: 165px; }
   .about-copy h2 { font-size: 39px; }
-  .about-note { grid-column: auto; padding: 0; }
-  .about-note p br { display: none; }
+  .about-note { grid-column: auto; padding: 20px 0 0; border-top: 1px solid #afb49f; border-left: 0; }
   .contact-section { padding-top: 83px; padding-bottom: 85px; }
   .contact-section h2 { font-size: 68px; }
   .contact-decoration { top: 65px; right: -25%; font-size: 200px; }
